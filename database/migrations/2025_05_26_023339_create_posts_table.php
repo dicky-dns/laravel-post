@@ -19,7 +19,7 @@ return new class extends Migration
                 ->cascadeOnDelete();
             $table->string('title');
             $table->text('content');
-            $table->boolean('is_draft')->default(true);
+            $table->boolean('status')->default(true);
             $table->dateTime('published_at')->nullable();
             $table->datetimes();
         });

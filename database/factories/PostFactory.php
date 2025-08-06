@@ -2,6 +2,7 @@
 
 namespace Database\Factories;
 
+use App\Http\Enums\PostStatus;
 use Illuminate\Database\Eloquent\Factories\Factory;
 
 /**
@@ -19,7 +20,7 @@ class PostFactory extends Factory
         return [
             'title' => fake()->sentence(),
             'content' => fake()->realText(),
-            'is_draft' => false,
+            'status' => PostStatus::Published->value,
             'published_at' => now(),
         ];
     }
